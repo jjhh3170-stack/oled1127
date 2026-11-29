@@ -49,6 +49,10 @@ S는 발광 분자 TDM이 기판 법선(z축)에 대해 이루는 각 θ의 분�
 - **S = 0**: ⟨cos<sup>2</sup>θ⟩ = 1/3. 배향이 무작위인 isotropic 상태이며 수평 : 수직 = 67 : 33이다.
 - **S = −0.5**: ⟨cos<sup>2</sup>θ⟩ = 0. 모든 TDM이 기판에 평행(θ = 90°)한 완전 수평 배향이며 수평 : 수직 = 100 : 0이다. 정면 방향 방사가 가장 크다.
 
+![](figures/fig_s_orient.png)
+
+**Fig. 1** S 값에 따른 TDM 배향 (화살표: TDM 방향, θ: 기판 법선과 이루는 각)
+
 ### 3. EML층의 수직/수평 배향에 따른 OLED 소자 EQE 변화에 대해 설명하시오.
 
 > EQE = γ × η<sub>S/T</sub> × Φ<sub>PL</sub> × η<sub>out</sub>
@@ -61,11 +65,11 @@ S는 발광 분자 TDM이 기판 법선(z축)에 대해 이루는 각 θ의 분�
 
 ![](figures/fig1_tcta.png)
 
-**Fig. 1** TCTA : Ir(ppy)<sub>2</sub>(acac)의 p-pol ADPL (519 nm)
+**Fig. 2** TCTA : Ir(ppy)<sub>2</sub>(acac)의 p-pol ADPL (519 nm)
 
 ![](figures/fig2_bepp2.png)
 
-**Fig. 2** Bepp<sub>2</sub> : Ir(ppy)<sub>2</sub>(acac)의 p-pol ADPL (523 nm)
+**Fig. 3** Bepp<sub>2</sub> : Ir(ppy)<sub>2</sub>(acac)의 p-pol ADPL (523 nm)
 
 **Table 1** ADPL fitting 결과
 
